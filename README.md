@@ -1,6 +1,6 @@
 # 🐱 Meow Meals
 
-![GitHub last commit](https://img.shields.io/github/last-commit/spacexplorer11/meow_meals?color=blue)    ![GitHub License](https://img.shields.io/github/license/spacexplorer11/meow_meals?color=darkgreen)  ![Modrinth Game Versions](https://img.shields.io/modrinth/game-versions/sVLmG6J3?color=green)  ![Modrinth Followers](https://img.shields.io/modrinth/followers/sVLmG6J3)  ![Modrinth Version](https://img.shields.io/modrinth/v/sVLmG6J3?color=orange)
+![Time spent](https://hackatime.hackclub.com/api/v1/badge/U08D22QNUVD/project/meowmeals-1.20.1,Meow%20Meals,meowmeals-1.21) ![GitHub last commit](https://img.shields.io/github/last-commit/spacexplorer11/meow_meals?color=blue)    ![GitHub License](https://img.shields.io/github/license/spacexplorer11/meow_meals?color=darkgreen)  ![Modrinth Game Versions](https://img.shields.io/modrinth/game-versions/sVLmG6J3?color=green)  ![Modrinth Followers](https://img.shields.io/modrinth/followers/sVLmG6J3)  ![Modrinth Version](https://img.shields.io/modrinth/v/sVLmG6J3?color=orange)
 ![Made with love](https://img.shields.io/badge/Made_with-❤️-red)
 
 [Watch Demo](https://youtu.be/02-HrM9J4-Q)
@@ -32,11 +32,6 @@ Huge thanks to the Hackclub team for inspiring me to make something purr-fect �
 
 ### [GitHub](https://github.com/spacexplorer11/meow_meals/releases/latest) Downloads
 ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/spacexplorer11/meow_meals/total)
-
-### Time Spent
-
-Spent for the initial mod (1.21): ![Hackatime Badge](https://hackatime-badge.hackclub.com/U08D22QNUVD/meowmeals-1.21)  
-Spent on the mod after adding more versions: ![Hackatime Badge](https://hackatime-badge.hackclub.com/U08D22QNUVD/meowmeals)
 
 ---
 
